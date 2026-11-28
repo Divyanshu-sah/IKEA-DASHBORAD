@@ -77,4 +77,4 @@ SELECT
 INTO dbo.RetailCombined
 FROM dbo.[Year 2009-2010];
 
-https://github.com/Divyanshu-sah/IKEA-DASHBORAD/blob/main/Overview%20Dashboard.png
+[Dashboard preview](https://github.com/Divyanshu-sah/IKEA-DASHBORAD/blob/main/Overview%20Dashboard.png)
