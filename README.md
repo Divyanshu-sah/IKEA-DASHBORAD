@@ -60,7 +60,10 @@ Leadership lacks visibility into customer value and churn, making retention effo
 - **Page 2 — Business Overview:** Headline KPIs (Customers, Revenue, Churn %, Avg Value), revenue/customer toggle, and trend charts filterable by date, country, and segment.
 - **Page 3 — RFM Analysis:** Segment performance breakdown (counts, revenue, average R/F/M scores) and churn trends over time.
 
----
+##Screenshort
+
+![Dashboard preview](https://github.com/Divyanshu-sah/IKEA-DASHBORAD/blob/main/Overview%20Dashboard.png?raw=true)
+
 
 ## Sample Code
 
@@ -77,6 +80,9 @@ SELECT
 INTO dbo.RetailCombined
 FROM dbo.[Year 2009-2010];
 
-##Screenshort
 
-![Dashboard preview](https://github.com/Divyanshu-sah/IKEA-DASHBORAD/blob/main/Overview%20Dashboard.png?raw=true)
+
+
+
+
+
